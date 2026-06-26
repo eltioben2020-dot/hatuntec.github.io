@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HATUNTEC – Tecnología con alma andina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       CABECERA / NAVEGACIÓN
+       Barra fija con logo, slogan y botones de navegación interna
+  ============================================================ -->
+  <header id="top">
+    <div class="nav-container">
+
+      <div class="nav-brand">
+        <span class="brand-name">HATUNTEC</span>
+        <span class="brand-slogan">Tecnología con alma andina</span>
+      </div>
+
+      <!-- Botones de navegación (scroll interno, no redirigen) -->
+      <nav>
+        <button class="nav-btn" onclick="irA('inicio')">Inicio</button>
+        <button class="nav-btn" onclick="irA('soluciones')">Soluciones</button>
+        <button class="nav-btn" onclick="irA('garantia')">Garantía</button>
+        <button class="nav-btn nav-btn--cta" onclick="irA('contacto')">Contacto</button>
+      </nav>
+
+      <!-- Menú hamburguesa para móvil -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Menú móvil desplegable -->
+    <div class="mobile-menu" id="mobileMenu">
+      <button onclick="irA('inicio'); closeMobile()">Inicio</button>
+      <button onclick="irA('soluciones'); closeMobile()">Soluciones</button>
+      <button onclick="irA('garantia'); closeMobile()">Garantía</button>
+      <button onclick="irA('contacto'); closeMobile()">Contacto</button>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       SECCIÓN 1: INICIO / HERO
+       Presentación principal del negocio con imagen de fondo
+  ============================================================ -->
+  <section id="inicio">
+    <div class="hero-overlay"></div>
+
+    <!-- ══════════════════════════════════════════════════════
+         📸 IMAGEN DE PORTADA
+         ─────────────────────────────────────────────────────
+         Reemplaza el valor de src="" con el nombre de tu foto.
+
+         PASOS:
+           1. Copia tu imagen a la misma carpeta que index.html
+           2. Cambia  src="TU_FOTO_AQUI.jpg"  por el nombre
+              exacto de tu archivo, por ejemplo:
+              src="portada.jpg"
+              src="foto-tienda.png"
+              src="banner-hatuntec.jpg"
+
+         RECOMENDACIÓN:
+           • Tamaño mínimo: 1200 x 700 px para que se vea nítida
+           • Formatos aceptados: .jpg  .png  .webp
+           • El texto "alt" describe la imagen (accesibilidad)
+    ══════════════════════════════════════════════════════ -->
+    <img
+      src="img.png"
+      alt="Foto de portada HATUNTEC"
+      class="hero-bg"
+    >
+
+    <div class="hero-content">
+      <span class="hero-eyebrow">Ancash, Perú</span>
+      <h1 class="hero-title">Tecnología con<br><em>alma andina</em></h1>
+      <p class="hero-desc">
+        Somos un negocio tecnológico de Ancash, Perú, que vende productos
+        tecnológicos vía online. Te ayudamos con la solución tecnológica
+        para tu negocio, empresa y a nivel personal.
+      </p>
+      <button class="hero-cta" onclick="irA('soluciones')">
+        Ver soluciones →
+      </button>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECCIÓN 2: SOLUCIONES
+       Ecosistema digital, pilares y servicios que ofrece HATUNTEC
+  ============================================================ -->
+  <section id="soluciones">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">Lo que hacemos</span>
+        <h2>Ecosistema digital <br>para negocios</h2>
+        <div class="pillars">
+          <span class="pill">Tecnología</span>
+          <span class="pill">Marketing</span>
+          <span class="pill">Web e IA</span>
+        </div>
+      </div>
+
+      <!-- Tarjetas de servicios -->
+      <div class="services-grid">
+
+        <div class="service-card">
+          <span class="service-icon">🖥️</span>
+          <p>Soporte tecnológico</p>
+        </div>
+
+        <div class="service-card">
+          <span class="service-icon">🌐</span>
+          <p>Presencia digital</p>
+        </div>
+
+        <div class="service-card">
+          <span class="service-icon">⚙️</span>
+          <p>Automatización de procesos</p>
+        </div>
+
+        <div class="service-card">
+          <span class="service-icon">📦</span>
+          <p>Venta e implementación de equipos</p>
+        </div>
+
+        <div class="service-card">
+          <span class="service-icon">🏢</span>
+          <p>Soluciones para negocios e instituciones</p>
+        </div>
+
+      </div>
+
+      <p class="solutions-tagline">
+        Conectamos personas, negocios y tecnología para impulsar
+        el crecimiento digital de nuestra región.
+      </p>
+
+      <!-- Botón para escanear / ver productos -->
+      <button class="scan-btn" onclick="window.open('https://www.facebook.com/hatuntec','_blank')">
+        📲 Escanea y descubre nuestros productos, servicios y proyectos
+      </button>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECCIÓN 3: GARANTÍA Y CONFIANZA
+       Destacada con fondo verde oscuro, propuesta de valor
+  ============================================================ -->
+  <section id="garantia">
+    <div class="container">
+
+      <div class="section-header section-header--light">
+        <span class="section-tag section-tag--light">Respaldo total</span>
+        <h2>Garantía y confianza</h2>
+      </div>
+
+      <div class="guarantee-grid">
+
+        <div class="guarantee-card">
+          <div class="guarantee-icon">✅</div>
+          <h3>Mejores marcas</h3>
+          <p>
+            Trabajamos con las mejores marcas para respaldar la garantía
+            en tus compras, además de una verificación de calidad del
+            producto antes de venderlo.
+          </p>
+        </div>
+
+        <div class="guarantee-card">
+          <div class="guarantee-icon">🤝</div>
+          <h3>Asesoría personalizada</h3>
+          <p>
+            Confianza en tus compras con asesoría personalizada para cada
+            tipo de necesidad, donde validamos tu compra desde el pedido
+            hasta la entrega del producto.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Botón Facebook dentro de la sección -->
+      <a class="fb-btn" href="https://www.facebook.com/hatuntec" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+        </svg>
+        Síguenos en Facebook
+      </a>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       PIE DE PÁGINA / CONTACTO
+       Información de contacto, redes y derechos
+  ============================================================ -->
+  <footer id="contacto">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <span class="brand-name">HATUNTEC</span>
+        <span class="footer-slogan">Tecnología con alma andina</span>
+      </div>
+
+      <div class="footer-contact">
+        <p class="footer-label">Contáctanos</p>
+        <a href="tel:+51970601870" class="footer-phone">📞 970 601 870</a>
+        <a href="https://www.facebook.com/hatuntec" target="_blank" rel="noopener" class="footer-fb">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+          </svg>
+          facebook.com/hatuntec
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer-copy">
+      <p>© 2025 HATUNTEC · Ancash, Perú · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+
+  <!-- Script JS externo -->
+  <script src="script.js"></script>
+
+</body>
+</html>
